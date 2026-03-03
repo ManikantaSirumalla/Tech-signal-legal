@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Signal Privacy Policy</title>
+    <meta name="description" content="Privacy Policy for the Tech Signal iOS app.">
+    <style>
+        :root {
+            --bg: #060b14;
+            --bg-soft: #0d1524;
+            --panel: rgba(12, 24, 42, 0.84);
+            --panel-border: rgba(132, 180, 255, 0.18);
+            --text: #f4f8ff;
+            --muted: #a8b7d6;
+            --accent: #4ea7ff;
+            --accent-soft: #7bc0ff;
+            --line: rgba(255, 255, 255, 0.08);
+            --shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Avenir Next", "Helvetica Neue", "Segoe UI", sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top left, rgba(78, 167, 255, 0.22), transparent 38%),
+                radial-gradient(circle at top right, rgba(41, 107, 214, 0.18), transparent 32%),
+                linear-gradient(180deg, #08101c 0%, #060b14 46%, #04070d 100%);
+        }
+
+        a {
+            color: var(--accent-soft);
+        }
+
+        .page-shell {
+            width: min(100%, 1120px);
+            margin: 0 auto;
+            padding: 32px 20px 56px;
+        }
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            padding: 28px;
+            border: 1px solid var(--panel-border);
+            border-radius: 28px;
+            background:
+                linear-gradient(145deg, rgba(16, 34, 58, 0.94), rgba(8, 14, 26, 0.94)),
+                var(--panel);
+            box-shadow: var(--shadow);
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: auto -10% -55% auto;
+            width: 340px;
+            height: 340px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(78, 167, 255, 0.16), transparent 62%);
+            pointer-events: none;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+
+        .brand img {
+            width: 68px;
+            height: 68px;
+            border-radius: 18px;
+            box-shadow: 0 10px 26px rgba(34, 100, 194, 0.28);
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .eyebrow {
+            margin: 0 0 4px;
+            font-size: 0.82rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent-soft);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            line-height: 0.96;
+            letter-spacing: -0.03em;
+        }
+
+        .hero p {
+            max-width: 760px;
+            margin: 18px 0 0;
+            color: var(--muted);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .meta-chip {
+            padding: 10px 14px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .card {
+            padding: 24px;
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            background: linear-gradient(180deg, rgba(15, 24, 41, 0.9), rgba(9, 14, 25, 0.94));
+            box-shadow: var(--shadow);
+        }
+
+        h2 {
+            margin: 0 0 12px;
+            font-size: 1.15rem;
+            letter-spacing: -0.02em;
+        }
+
+        p,
+        li {
+            color: var(--muted);
+            line-height: 1.75;
+            font-size: 0.98rem;
+        }
+
+        ul {
+            margin: 10px 0 0;
+            padding-left: 20px;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .notice {
+            margin-top: 20px;
+            padding: 18px 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(78, 167, 255, 0.16);
+            background: rgba(78, 167, 255, 0.06);
+            color: var(--muted);
+        }
+
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+            color: #8092b7;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 760px) {
+            .page-shell {
+                padding: 20px 14px 40px;
+            }
+
+            .hero,
+            .card {
+                padding: 20px;
+                border-radius: 22px;
+            }
+
+            .brand {
+                align-items: flex-start;
+            }
+
+            .brand img {
+                width: 58px;
+                height: 58px;
+                border-radius: 16px;
+            }
+
+            .two-column {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="page-shell">
+        <section class="hero">
+            <div class="brand">
+                <img
+                    src="./Tech%20Pulse/Assets.xcassets/AppLogo.imageset/Untitled-iOS-Default-1024x1024@1x.png"
+                    alt="Tech Signal logo"
+                >
+                <div>
+                    <p class="eyebrow">Privacy Policy</p>
+                    <h1>Tech Signal</h1>
+                </div>
+            </div>
+
+            <p>
+                This Privacy Policy explains how Tech Signal collects, uses, and stores information when you use the
+                Tech Signal iOS app. Tech Signal is designed to deliver a curated technology news experience with local
+                personalization and optional notifications, while minimizing data collection.
+            </p>
+
+            <div class="meta">
+                <div class="meta-chip">Effective Date: March 3, 2026</div>
+                <div class="meta-chip">Applies to: Tech Signal for iPhone</div>
+            </div>
+        </section>
+
+        <section class="content-grid">
+            <section class="card">
+                <h2>1. Information We Collect</h2>
+                <p>
+                    Tech Signal does not require you to create an account and does not maintain a user profile on our
+                    servers. The app primarily stores preference and content-management data on your device.
+                </p>
+                <ul>
+                    <li>App preferences such as default feed source, selected subreddits, selected languages, and display settings.</li>
+                    <li>On-device saved items such as bookmarks, liked posts, muted authors, and reported content IDs.</li>
+                    <li>Your notification preference if you enable new story alerts.</li>
+                    <li>Standard network requests needed to load public content from supported news and developer sources.</li>
+                </ul>
+            </section>
+
+            <section class="two-column">
+                <section class="card">
+                    <h2>2. What We Do Not Collect</h2>
+                    <ul>
+                        <li>We do not require a username, password, or account registration.</li>
+                        <li>We do not sell your personal information.</li>
+                        <li>We do not use third-party advertising SDKs in the app.</li>
+                        <li>We do not track you across other companies' apps or websites.</li>
+                    </ul>
+                </section>
+
+                <section class="card">
+                    <h2>3. How We Use Information</h2>
+                    <ul>
+                        <li>To personalize the feed based on your source and content preferences.</li>
+                        <li>To keep your saved bookmarks, likes, and moderation choices available on your device.</li>
+                        <li>To send local device notifications only if you enable new story alerts.</li>
+                        <li>To support app functionality such as hiding content you report or authors you mute.</li>
+                    </ul>
+                </section>
+            </section>
+
+            <section class="card">
+                <h2>4. Data Storage and Retention</h2>
+                <p>
+                    Preference data and saved content are stored locally on your device. Tech Signal does not currently
+                    provide a cloud account or server-side sync for this information. In most cases, your stored app data
+                    remains on your device until you remove it in the app, reset settings, clear saved items, or delete the app.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>5. Notifications</h2>
+                <p>
+                    If you enable new story alerts, Tech Signal may request permission to display notifications on your
+                    device. These alerts are local notifications generated by the app. You can disable notifications at
+                    any time in the app or in your device settings.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>6. Third-Party Content and External Links</h2>
+                <p>
+                    Tech Signal displays content aggregated from third-party sources such as public APIs, RSS feeds, and
+                    external websites. When you open a story or link outside the app, the destination site or service may
+                    collect information under its own privacy policy. Tech Signal is not responsible for the privacy practices
+                    of third-party sites or services.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>7. Sharing of Information</h2>
+                <p>
+                    Tech Signal does not share your locally stored preferences or saved content with a remote backend
+                    operated by us. Information may only be disclosed if required by law, regulation, or a valid legal process.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>8. Children's Privacy</h2>
+                <p>
+                    Tech Signal is not directed to children under 13. If you believe a child has provided personal information
+                    through the app in a way not intended by this policy, contact us and we will review the issue.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>9. Changes to This Policy</h2>
+                <p>
+                    We may update this Privacy Policy from time to time to reflect product changes, legal requirements, or
+                    operational updates. When we make material changes, we will update the effective date on this page.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>10. Contact</h2>
+                <p>
+                    If you have questions about this Privacy Policy or Tech Signal's data practices, contact:
+                    <a href="mailto:feedback@techsignal.app">feedback@techsignal.app</a>
+                </p>
+            </section>
+        </section>
+
+        <section class="notice">
+            This page is written to match the current app behavior in this codebase: local preferences, local bookmarks,
+            optional local notifications, and no in-app account system. If your data practices change before release,
+            update this policy before publishing it.
+        </section>
+
+        <p class="footer">Tech Signal</p>
+    </main>
+</body>
+</html>
